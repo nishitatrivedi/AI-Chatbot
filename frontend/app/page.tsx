@@ -193,9 +193,9 @@ export default function Home() {
   useEffect(() => {
     if (!token || !selectedCategory) return;
 
-    const socket = io("http://localhost:5000", {
-      auth: { token },
-    });
+    const socket = io("https://ai-chatbot-backend-etyd.onrender.com", {
+  auth: { token },
+});
 
     socketRef.current = socket;
 
