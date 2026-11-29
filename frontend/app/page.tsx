@@ -244,7 +244,7 @@ export default function Home() {
     });
 
     fetch(
-      `http://localhost:5000/history?category=${selectedCategory.id}`,
+      `https://ai-chatbot-backend-etyd.onrender.com/history?category=${selectedCategory.id}`,
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -324,7 +324,7 @@ export default function Home() {
       const endpoint = isSignup ? "/signup" : "/login";
 
       const response = await fetch(
-        `http://localhost:5000${endpoint}`,
+        `https://ai-chatbot-backend-etyd.onrender.com${endpoint}`,
         {
           method: "POST",
           headers: {
@@ -436,7 +436,7 @@ export default function Home() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/feedback/${item.messageId}`,
+        `https://ai-chatbot-backend-etyd.onrender.com/feedback/${item.messageId}`,
         {
           method: "PATCH",
           headers: {
