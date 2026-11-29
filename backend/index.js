@@ -21,7 +21,11 @@ const FRONTEND_URL =
 // -------------------- CORS & MIDDLEWARE --------------------
 
 const corsOptions = {
-  origin: FRONTEND_URL,
+  origin: [
+    FRONTEND_URL,
+    "http://localhost:3000",
+    "http://localhost:3001",
+  ],
   methods: ["GET", "POST", "PATCH"],
 };
 
