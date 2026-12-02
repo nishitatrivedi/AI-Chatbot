@@ -21,10 +21,13 @@ const FRONTEND_URL =
 // -------------------- CORS & MIDDLEWARE --------------------
 
 const corsOptions = {
+
   origin: [
-    FRONTEND_URL,
-    "http://localhost:3000",
-    "http://localhost:3001",
+  FRONTEND_URL,
+  "https://ai-chatbot-frontend-zbcl.onrender.com",
+  "http://localhost:3000",
+  "http://localhost:3001",
+
   ],
   methods: ["GET", "POST", "PATCH"],
 };
