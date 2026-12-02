@@ -193,7 +193,7 @@ export default function Home() {
   useEffect(() => {
     if (!token || !selectedCategory) return;
 
-    const socket = io("https://ai-chatbot-backend-etyd.onrender.com", {
+    const socket = io("https://ai-chatbot-backend-etyd.onrender.com",  {
   auth: { token },
 });
 
