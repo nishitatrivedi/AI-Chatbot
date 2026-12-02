@@ -193,7 +193,7 @@ export default function Home() {
   useEffect(() => {
     if (!token || !selectedCategory) return;
 
-    const socket = io("https://ai-chatbot-backend-etyd.onrender.com",  {
+    const socket = io("https://ai-chatbot-backend-uswest.onrender.com",  {
   auth: { token },
 });
 
@@ -244,7 +244,7 @@ export default function Home() {
     });
 
     fetch(
-      `https://ai-chatbot-backend-etyd.onrender.com/history?category=${selectedCategory.id}`,
+      `https://ai-chatbot-backend-uswest.onrender.com/history?category=${selectedCategory.id}`,
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -324,7 +324,7 @@ export default function Home() {
       const endpoint = isSignup ? "/signup" : "/login";
 
       const response = await fetch(
-        `https://ai-chatbot-backend-etyd.onrender.com${endpoint}`,
+        `https://ai-chatbot-backend-uswest.onrender.com${endpoint}`,
         {
           method: "POST",
           headers: {
@@ -436,7 +436,7 @@ export default function Home() {
 
     try {
       const response = await fetch(
-        `https://ai-chatbot-backend-etyd.onrender.com/feedback/${item.messageId}`,
+        `https://ai-chatbot-backend-uswest.onrender.com/feedback/${item.messageId}`,
         {
           method: "PATCH",
           headers: {
